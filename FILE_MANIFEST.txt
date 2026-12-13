@@ -1,0 +1,17 @@
+client/src/pages/FacultyDiscoveryPage.jsx
+client/src/pages/SmartFacultySearchPage.jsx
+server/routes/facultyRoutes.js
+server/routes/supportRoutes.js
+server/controllers/facultyController.js
+server/controllers/supportController.js
+server/controllers/controllerFactory.js
+server/services/facultySearchService.js
+server/services/facultyService.js
+server/services/userService.js
+server/services/supportService.js
+server/models/FacultySearchHistory.js
+server/models/User.js
+server/models/SupportRequest.js
+server/middlewares/authMiddleware.js
+server/utils/http.js
+server/utils/topicMatcher.js
