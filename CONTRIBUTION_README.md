@@ -1,8 +1,7 @@
-# Module 1 — Fatin Noor Hoque
+# Module 1 — Makib
 
 ## Assigned functions
-- **F1 – Secure Login and Role-Based Dashboard**
-- **F4 – Teacher and Student Public Forum**
+- **F2 – Student and Faculty Academic Profile Management**
 
 ## Purpose
 This ZIP contains the feature-related source files for this member's assigned functions, taken from the integrated Project 3 source. It is a **feature contribution bundle**, not a standalone runnable React/Node application.
@@ -19,7 +18,7 @@ Example Windows CMD commands after extracting the files into your existing repos
 ```bat
 git status
 git add client server
-git commit -m "Module 1 - Fatin Noor Hoque feature contribution"
+git commit -m "Module 1 - Makib feature contribution"
 git push
 ```
 
