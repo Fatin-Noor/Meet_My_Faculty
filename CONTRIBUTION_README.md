@@ -1,8 +1,8 @@
-# Module 1 — Fatin Noor Hoque
+# Module 2 — Makib
 
 ## Assigned functions
-- **F1 – Secure Login and Role-Based Dashboard**
-- **F4 – Teacher and Student Public Forum**
+- **F6 – Private Academic Support Request**
+- **F8 – Academic Progress Tracker**
 
 ## Purpose
 This ZIP contains the feature-related source files for this member's assigned functions, taken from the integrated Project 3 source. It is a **feature contribution bundle**, not a standalone runnable React/Node application.
@@ -19,7 +19,7 @@ Example Windows CMD commands after extracting the files into your existing repos
 ```bat
 git status
 git add client server
-git commit -m "Module 1 - Fatin Noor Hoque feature contribution"
+git commit -m "Module 2 - Makib feature contribution"
 git push
 ```
 
@@ -35,7 +35,7 @@ The following project-wide files are intentionally not duplicated in every ZIP. 
 The full project already registers the feature routers in `server/app.js` and connects the pages through `AppShell.jsx`. Preserve those shared integration files when combining member contributions.
 
 ## Shared page note
-- This package does not duplicate any special combined page beyond the common app shell.
+- `client/src/pages/AcademicSupportPage.jsx` contains both private support and meeting-management tabs; the identical page is included in both member packages.
 
 ## Security and setup
 - No private `.env` file, database password, JWT secret, `node_modules`, or `dist` folder is included.
